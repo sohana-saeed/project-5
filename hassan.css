@@ -1,0 +1,77 @@
+body {
+    margin: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(black, darked);
+    color: rgb(20, 19, 19);
+    background-color: darkblue;
+
+
+}
+
+h1 {
+    background-image: url("5.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    text-align: center;
+    padding: 200px;
+    color: black;
+}
+
+.hero {
+    text-align: center;
+}
+
+.card {
+    width: 250px;
+    background-color: black;
+    border-radius: 15px;
+    overflow: hidden;
+    margin: 50px auto;
+    transition: o.4s;
+    color: white;
+    text-align: center;
+}
+
+.card :hover {
+    transform: scale (1.08);
+    box-shadow: 0 0 20px red;
+
+}
+
+card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+
+
+}
+
+.card h2 {
+    padding: 10px;
+}
+
+.card p {
+    padding: 10px;
+}
+
+.btn {
+    display: inline-block;
+    margin-bottom: 20px;
+    background-color: darkred;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+
+
+}
+
+.btn:hover {
+    background-color: orange;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+    background-color: orange;
+}
